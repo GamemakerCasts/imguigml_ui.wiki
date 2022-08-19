@@ -23,3 +23,11 @@ Once you have installed the files you will want to create a new instance of `"ui
 ui = new UI();
 ui.init();
 ```
+
+The final step you need in the setup will be to ensure that the UI class is ready. To do so call the following inside your step event while encapsulating all your `ui` call inside the if statement.
+
+```
+if(ui.ready()) {
+  // all ui.* calls in here
+}
+```
